@@ -47,6 +47,8 @@ git push --dry-run
 
 ## 5. 日常提交和同步
 
+printf '/.claude/\n/.mcp.json\n' >> .gitignore
+
 在项目目录执行 `git pull --ff-only` 获取更新。修改完成后，先检查变更，再提交需要的文件。以下命令只暂存 README 的修改。
 
 ```bash
